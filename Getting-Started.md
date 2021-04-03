@@ -13,3 +13,4 @@ Follow the tutorial there to get ROS2 installed for your system
 //TODO: Update with instructions for using Docker to install everything once we have a Docker image built for it
 
 ## Understanding the Codebase
+First things first: Don't be discouraged by the overall size of this project's package, most of the files/data are auto-generated build/CMake/log files. The 
