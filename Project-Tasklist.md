@@ -19,6 +19,7 @@ Below are the completed and incomplete tasks for the project. Wherever possible,
 
 ## Autonomy
 Long-Term Goal: Implement Full Autonomy
+Autonomy Documentation [here](https://github.com/Razorbotz/RMC-Code-20-21/wiki/Autonomy-and-ZED-Tracking)
 - [ ] Autonomy Core
   - Explore potential datasets for a computer vision-based object recognition model
     - May be implemented using YOLO or similar real-time object recognition neural network
