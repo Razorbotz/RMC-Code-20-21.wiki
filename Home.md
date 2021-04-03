@@ -2,7 +2,7 @@
 This wiki should serve as documentation within Github for the Razorbotz 2020-2021 Project code, as well as a reference for best practices for the benefit of future computer systems teams. 
 
 ## Note on the Code
-You will notice that the project has many lines of code, but most of it is auto-generated build/CMake/log files and binary so and such. See the [Getting Started](<link>) guide to get an overview of how to approach the project.
+You will notice that the project has many lines of code, but most of it is auto-generated build/CMake/log files and binary so and such. See the [Getting Started](https://github.com/Razorbotz/RMC-Code-20-21/wiki/Getting-Started) guide to get an overview of how to approach the project.
 
 Generally, we can ignore the build/install/log files except for checking/debugging. //again, check this info
 
