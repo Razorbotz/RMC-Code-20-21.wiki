@@ -1,7 +1,7 @@
-## Welcome to the RMC-Code-20-21 wiki!
+# Welcome to the RMC-Code-20-21 wiki!
 This wiki should serve as documentation within Github for the Razorbotz 2020-2021 Project code, as well as a reference for best practices for the benefit of future computer systems teams. 
 
-# Notes on the Code
+## Notes on the Code
 You will notice that the project has many lines of code, but most of it is auto-generated build/CMake/log files and binary so and such. The source code that we should be concerned with should be located under the following subdirectories: 
 * ROS2/skinny/src
 * ?C++? //someone check me on this, I notice the aruco stuff is in there
