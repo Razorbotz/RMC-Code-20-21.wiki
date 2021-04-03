@@ -13,4 +13,16 @@ Follow the tutorial there to get ROS2 installed for your system
 //TODO: Update with instructions for using Docker to install everything once we have a Docker image built for it
 
 ## Understanding the Codebase
-First things first: Don't be discouraged by the overall size of this project's package, most of the files/data are auto-generated build/CMake/log files. The 
+First things first: Don't be discouraged by the overall size of this project's package, most of the files/data are auto-generated build/CMake/log files. The code that we're concerned with is under the following directories:
+* Root/C++ //Mainly for the Robot Controller Client. TODO: Explain why this is at the root directory and not part of ROS2/skinny/src
+* ROS2/skinny/src //The majority of the code for the robot.
+
+The ROS2/skinny directory contains folders for each of the packages that contain the ROS2 nodes for the project.
+
+### Structure of the packages
+ROS2 packages all contain the following:
+* src folder //contains the source code / node files
+* CMakeLists.txt //auto-generated file necessary for C++ ROS2 packages
+* package.xml //auto-generated file necessary for C++ ROS2 packages
+
+The src folder within a package contains the .cpp files that define nodes and supporting files for classes/objects/functions relevant to that package.
