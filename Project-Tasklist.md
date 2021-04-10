@@ -16,6 +16,8 @@ Below are the completed and incomplete tasks for the project. Wherever possible,
 - [ ] Create a more User-Friendly UI Design
   - Consult with Project Lead on recommendations
   - Look into GTK Project for relevant UI widgets
+- [ ] Update Talon/Victor code in the communication node for this year's hardware
+  - Prior year had 3 Talon / 2 Victor interfaces, now we have 4 Talon / 1 Victor 
 
 ## Autonomy
 Long-Term Goal: Implement Full Autonomy  
