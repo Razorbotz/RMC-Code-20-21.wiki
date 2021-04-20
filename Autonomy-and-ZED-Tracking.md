@@ -26,9 +26,11 @@ The following files must be in the `skinny/` folder:
 
 If any of the first three files are not present, you can download them using `wget` as follows [(source)](https://github.com/ros2/openrobotics_darknet_ros#example). This will download the weights, configuration, and names necessary to evaluate images from the [COCO](https://cocodataset.org/#home) dataset.
 
-- `yolov3-tiny.cfg`: `wget https://raw.githubusercontent.com/pjreddie/darknet/f86901f6177dfc6116360a13cc06ab680e0c86b0/cfg/yolov3-tiny.cfg`
-- `yolov3-tiny.weights`: `wget https://pjreddie.com/media/files/yolov3-tiny.weights`
-- `coco.names`: `wget https://raw.githubusercontent.com/pjreddie/darknet/c6afc7ff1499fbbe64069e1843d7929bd7ae2eaa/data/coco.names`
+```
+wget https://raw.githubusercontent.com/pjreddie/darknet/f86901f6177dfc6116360a13cc06ab680e0c86b0/cfg/yolov3-tiny.cfg
+wget https://pjreddie.com/media/files/yolov3-tiny.weights
+wget https://raw.githubusercontent.com/pjreddie/darknet/c6afc7ff1499fbbe64069e1843d7929bd7ae2eaa/data/coco.names
+```
 
 If the parameters file is not present, you can create one following the example from [here](https://github.com/ros2/openrobotics_darknet_ros#example).
 
