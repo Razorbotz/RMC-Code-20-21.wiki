@@ -2,7 +2,7 @@
 
 ## Functions:
 
-***findOdriveObjects(self)**:  Connects to the two ODrive motor controller boards.  Currently the code uses board 206736A1424D as the elevation control board and board 20773881304E to control the auger speed and angle.
+***`findOdriveObjects(self)`***:  Connects to the two ODrive motor controller boards.  Currently the code uses board 206736A1424D as the elevation control board and board 20773881304E to control the auger speed and angle.
 
 ***calibrate(self)**:  Calls calibration function for both axes on both boards to allow the encoders to orient and to allow the motors to run without errors.
 
