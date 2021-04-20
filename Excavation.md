@@ -1,6 +1,6 @@
-##Excavation Overview:
+#Excavation Overview:#
 
-##Functions:
+##Functions:##
 
 *findOdriveObjects(self):  Connects to the two ODrive motor controller boards.  Currently the code uses board 206736A1424D as the elevation control board and board 20773881304E to control the auger speed and angle.
 
@@ -16,7 +16,7 @@
 
 *init(self):  Creates ROS2 node called excavation_node and subscriptions to excavationElevation, excavationAuger, and excavationAngle, then calls findODriveObjects(), calibrate(), and setRequestedState()
 
-##Resources:
+##Resources:##
 
 *ODrive Documentation: https://docs.odriverobotics.com/
 
