@@ -2,7 +2,7 @@ Below are the completed and incomplete tasks for the project. Wherever possible,
 
 ## General Tasks
 - [x] Update ROS1 code to ROS2
-- [ ] Trim Current Modules
+- [x] Trim Current Modules
   - Study Current Code to understand functionality
   - Remove code that is no longer applicable to the current project
     - Communicate these specifics/changes with design teams
