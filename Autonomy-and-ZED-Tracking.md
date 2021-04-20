@@ -60,5 +60,9 @@ If the `zed_wrapper` and `detector_node` modules are running, a third node, `zed
 
 - TODO discuss changing FPS
 
+## Training Darknet
+
+- How to do this?
+
 
 //TODO: I (Jett) know nothing about this so I'm trusting you @Calvin @Carson to add info to this page. Structure it however you wish
