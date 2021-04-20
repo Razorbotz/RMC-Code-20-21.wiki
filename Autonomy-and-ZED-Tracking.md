@@ -11,6 +11,52 @@ Required Materials:
 * ZED Camera
 * ZED SDK
 
+## Connecting to the ZED camera
+
+- TODO discuss starting the ZED camera, allowing it to communicate with YOLO/etc.
+
+# YOLO Object Detection Network
+
+## Prerequisites
+The following files must be in the `skinny/` folder:
+- `coco.names`
+- `yolov3-tiny.weights`
+- `yolov3-tiny.cfg`
+- `detector_node_params.yml`
+
+If any of the first three files are not present, you can download them using `wget` as follows [(source)](https://github.com/ros2/openrobotics_darknet_ros#example). This will download the weights, configuration, and names necessary to evaluate images from the [COCO](https://cocodataset.org/#home) dataset.
+
+- `yolov3-tiny.cfg`: `wget https://raw.githubusercontent.com/pjreddie/darknet/f86901f6177dfc6116360a13cc06ab680e0c86b0/cfg/yolov3-tiny.cfg`
+- `yolov3-tiny.weights`: `wget https://pjreddie.com/media/files/yolov3-tiny.weights`
+- `coco.names`: `wget https://raw.githubusercontent.com/pjreddie/darknet/c6afc7ff1499fbbe64069e1843d7929bd7ae2eaa/data/coco.names`
+
+If the parameters file is not present, you can create one following the example from [here](https://github.com/ros2/openrobotics_darknet_ros#example).
+
+## Running the Darknet YOLO network
+With files present, run the following command (in `skinny/`, and with the workspace sourced):
+`ros2 run openrobotics_darknet_ros detector_node --ros-args --params-file detector_node_params.yml`
+
+The network communicates using the following ROS2 topics:
+- `/detector_node/images`: Images published here are processed by Darknet
+- `/detector_node/detections`: A list of bounding boxes of objects detected by Darknet
+
+## Object detection demo
+To demo the Darknet network on some premade images, `.jpg` images can be added to the folder `/home/team/Vision/images/`. With images in this folder, an image generator node can be run to create images and listen to predictions. The node automatically logs the predictions for each image, as they are processed, to the console.
+
+First, initialize the Darknet YOLO network by starting the `detector_node` node (see above). Then, launch the `image_generator` node as follows:
+
+`ros2 run test_image_generator image_generator`
+
+If you have another source of images being published (say, from the ZED camera), a separate node, `image_listener`, listens for detections from Darknet (without publishing any sets of images). Run the `image_listener` node as follows:
+
+`ros2 run test_image_generator image_listener`
+
+## Communicating with ZED
+If the `zed_wrapper` and `detector_node` modules are running, a third node, `zed_image_passer`, will pass images from the ZED camera to the Darknet detector node. The `zed_image_passer` node can be run as follows:
+
+`ros2 run zed_camera zed_image_passer`
+
+- TODO discuss changing FPS
 
 
 //TODO: I (Jett) know nothing about this so I'm trusting you @Calvin @Carson to add info to this page. Structure it however you wish
