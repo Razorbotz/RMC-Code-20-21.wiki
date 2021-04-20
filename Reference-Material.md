@@ -12,5 +12,5 @@ Tutorials I referenced while adjusting to the project:
 * C++ Member Access Refresher (the -> operator in particular): https://en.cppreference.com/w/cpp/language/operator_member_access
 
 ROS2 Documentation:
-* https://docs.ros.org/en/eloquent/Installation.html
-* https://docs.ros.org/en/eloquent/Tutorials.html
+* ROS2 Eloquent Installation: https://docs.ros.org/en/eloquent/Installation.html
+* ROS2 Eloquent Tutorials: https://docs.ros.org/en/eloquent/Tutorials.html
