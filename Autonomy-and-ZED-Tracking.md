@@ -6,6 +6,25 @@ This page should provide an overview of how Autonomy and the ZED camera have bee
 * ZED Tracking
 * Aruco
 
+## Node and topic breakdown
+![A breakdown of the nodes and topics used to run the vision module via the ZED camera (and testing nodes).](https://i.imgur.com/mrSoAmT.png)
+
+### Packages and nodes
+- `zed_wrapper`: Package that communicates with the ZED camera. [(Source)](https://github.com/stereolabs/zed-ros2-wrapper)
+  - `zed_node`: Node that publishes images captured by the ZED camera. 
+- `openrobotics_darknet_ros`: Package that communicates with the Darknet network. [(Source)](https://github.com/ros2/openrobotics_darknet_ros)
+  - `detector_node`: Node that sends images to Darknet, and publishes detections the network makes.
+- `zed_camera`: Package that passes images from the ZED camera to Darknet.
+  - `zed_img_passer`: Node that, when running, listens for images from the ZED camera and passes them to Darknet.
+- `test_image_generator`: Package of test nodes that can log detections or publish a set of `.jpg` images.
+  - `image_generator`: Node that looks for images in a predetermined folder, and publishes them to Darknet. It also listens for detections from Darknet and prints them to the console/log.
+  - `image_listener`: Node that listens for detections from Darknet and prints them to the console/log.
+
+### Topics
+- `/zed/zed_node/rgb/image_rect_color`: RGB color image from the ZED camera.
+- `/detector_node/images`: Channel for sharing images to be processed by Darknet for object detection.
+- `/detector_node/detections`: Channel for sharing object detections (class, position, bounding box) by Darknet.
+
 # ZED Tracking
 Required Materials:
 * ZED Camera
