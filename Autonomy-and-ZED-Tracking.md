@@ -30,6 +30,12 @@ Required Materials:
 * ZED Camera
 * ZED SDK
 
+## Prerequisites
+When cloning this repository from source, you must also clone the [zed-ros2-wrapper](https://github.com/stereolabs/zed-ros2-wrapper/tree/11ca6484df8aaf2cc6a0ecb524182c0d93c56c42) repository. To do so, run these commands:
+
+- `cd ROS2/skinny/src`
+- `git clone https://github.com/stereolabs/zed-ros2-wrapper/tree/11ca6484df8aaf2cc6a0ecb524182c0d93c56c42`
+
 ## Connecting to the ZED camera
 
 - TODO discuss starting the ZED camera, allowing it to communicate with YOLO/etc.
@@ -37,6 +43,10 @@ Required Materials:
 # YOLO Object Detection Network
 
 ## Prerequisites
+When cloning this repository from source, you must also clone the [openrobotics_darknet_ros](https://github.com/ros2/openrobotics_darknet_ros) repository. To do so, run these commands:
+- `cd ROS2/skinny/src`
+- `git clone https://github.com/ros2/openrobotics_darknet_ros/tree/be4fd04c0ea8fbed80b3549283701e16145422c6`
+
 The following files must be in the `skinny/` folder:
 - `coco.names`
 - `yolov3-tiny.weights`
