@@ -82,7 +82,7 @@ This will publish `.jpg` images in `/home/team/Vision/images` every 3 seconds.
 
 The source directory and publishing interval can be changed by calling the node with ROS2 params as follows:
 
-`ros2 run test_image_generator image_listener –ros-args -p im_dir="/path/to/directory" -p timer_pd 0.5`
+`ros2 run test_image_generator image_listener –ros-args -p im_dir:="/path/to/directory" -p timer_pd:=0.5`
 
 - `im_dir` is the source path of a set of `.jpg` images (other files can be in there as well, but they will be ignored)
 - `timer_pd` is the time between image publications in seconds (can be a floating point or integer value)
