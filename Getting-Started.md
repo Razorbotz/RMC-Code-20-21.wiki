@@ -3,17 +3,16 @@ This page intends to provide a starting point and overview of the project, as we
 
 ## Overview
 * Prerequisites
-* Installing ROS2
 * Understanding the Codebase
 * How to contribute
 
 ## Prerequisites
 ### Installing CMake
-The project uses CMake to build the project.  If your machine does not have CMake already installed, download the latest version from the CMake website located here: https://cmake.org/download/.  Follow the directions on the page to download and install the files.
+The project uses CMake to build the project.  If your machine does not have CMake already installed, download the latest version from the CMake website located [here](https://cmake.org/download/).  Follow the directions on the page to download and install the files.
 
 ### Installing ROS2
-We recommend installing ROS2 from binary as described in the ROS2 docs (For the Eloquent distribution: https://docs.ros.org/en/eloquent/Installation.html)
-Follow the tutorial there to get ROS2 installed for your system
+The project uses the Eloquent distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/eloquent/Installation.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
+
 
 //TODO: Add advice and tutorial/links to install via a Virtual Machine
 
