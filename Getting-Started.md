@@ -7,13 +7,18 @@ This page intends to provide a starting point and overview of the project, as we
 * How to contribute
 
 ## Prerequisites
-To begin the project, clone the repository to your local machine.................
+To begin the project, clone the repository to your local machine.
+
 ### Installing CMake
 The project uses CMake to build the project.  If your machine does not have CMake already installed, download the latest version from the CMake website located [here](https://cmake.org/download/).  Follow the directions on the page to download and install the files.
 
 ### Installing ROS2
 The project uses the Eloquent distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/eloquent/Installation.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
 
+### Installing glib
+Install the glibmm, gtkmm, and gdkmm libraries to build the control panel for the robot.
+
+//TODO: Update information about building control panel via CMake.
 
 //TODO: Add advice and tutorial/links to install via a Virtual Machine
 
