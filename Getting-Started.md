@@ -16,7 +16,7 @@ Follow the tutorial there to get ROS2 installed for your system
 
 ## Understanding the Codebase
 First things first: Don't be discouraged by the overall size of this project's package, most of the files/data are auto-generated build/CMake/log files. The code that we're concerned with is under the following directories:
-* Root/C++ //Mainly for the Robot Controller Client. This code was written to interface between the robot and the computer controlling it.  It runs pure C++ code instead of spinning a ROS2 node.  TODO: Explain why this is at the root directory and not part of ROS2/skinny/src
+* Root/C++ //Mainly for the Robot Controller Client. This code was written to interface between the robot and the computer controlling it.  It runs pure C++ code instead of spinning a ROS2 node.  This code was written to run on the client machine instead of on the robot, which is why the code is not in the ROS directory.
 * ROS2/skinny/src //The majority of the code for the robot.
 
 The ROS2/skinny directory contains folders for each of the packages that contain the ROS2 nodes for the project.
