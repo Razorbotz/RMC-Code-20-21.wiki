@@ -8,7 +8,7 @@ This page intends to provide a starting point and overview of the project, as we
 * How to contribute
 
 ## Prerequisites
-# Installing ROS2
+### Installing ROS2
 
 ## Installing ROS2
 We recommend installing ROS2 from binary as described in the ROS2 docs (For the Eloquent distribution: https://docs.ros.org/en/eloquent/Installation.html)
