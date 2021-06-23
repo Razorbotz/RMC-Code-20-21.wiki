@@ -7,6 +7,7 @@ This page intends to provide a starting point and overview of the project, as we
 * How to contribute
 
 ## Prerequisites
+To begin the project, clone the repository to your local machine.................
 ### Installing CMake
 The project uses CMake to build the project.  If your machine does not have CMake already installed, download the latest version from the CMake website located [here](https://cmake.org/download/).  Follow the directions on the page to download and install the files.
 
