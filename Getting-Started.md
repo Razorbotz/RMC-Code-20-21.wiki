@@ -6,11 +6,11 @@ This page intends to provide a starting point and overview of the project, as we
 * Understanding the Codebase
 * How to contribute
 
-## Prerequisites
-To begin the project, install VirtualBox or another virtualization software to your computer.
+## Prerequisites - Windows
+To begin the project, install VirtualBox or another virtualization software to your computer.  If you are using Linux, disregard the VirtualBox installation.
 
 ### Installing VirtualBox
-To install VirtualBox, download the software [here](https://www.virtualbox.org/wiki/Downloads).  After downloading and installing VirtualBox, download an image of Ubuntu 18.04 and install Ubuntu.  A tutorial on how to do so is located [here](https://www.lifewire.com/install-ubuntu-linux-windows-10-steps-2202108).  
+To install VirtualBox, download the software [here](https://www.virtualbox.org/wiki/Downloads).  After downloading and installing VirtualBox, download an image of Ubuntu 18.04 and install Ubuntu.  A tutorial on how to do so is located [here](https://www.lifewire.com/install-u  buntu-linux-windows-10-steps-2202108).  
 
 ### Installing ROS2
 The project uses the Eloquent distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/eloquent/Installation/Linux-Install-Debians.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
