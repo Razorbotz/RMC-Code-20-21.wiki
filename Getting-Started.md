@@ -18,9 +18,13 @@ The project uses the Eloquent distribution of ROS2.  The installation guide is l
 ### Installing glib
 Install the glibmm, gtkmm, and gdkmm libraries to build the control panel for the robot.
 sudo apt-get update -y
+
 sudo apt-get install -y libglibmm-2.4-1c2a
+
 sudo apt-get install libgtk2.0-dev
+
 sudo apt-get install libsdl2-dev
+
 sudo apt-get install libgtkmm-3.0-dev
 
 ### Building Control Panel
