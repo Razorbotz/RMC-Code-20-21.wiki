@@ -1,5 +1,5 @@
 # Welcome to the Razorbotz NASA Robotic Mining Competition Project!
-This page intends to provide a starting point and overview of the project, as well as a roadmap for how to get involved with the project even if you aren't familiar with the code or technology stack. 
+This page intends to provide a starting point and overview of the project, as well as a roadmap for how to get involved with the project even if you aren't familiar with the code or technology stack. Please note that these links may not be up to date and any links should be followed at your own risk.
 
 ## Overview
 * Prerequisites
@@ -7,22 +7,24 @@ This page intends to provide a starting point and overview of the project, as we
 * How to contribute
 
 ## Prerequisites
-To begin the project, clone the repository to your local machine.
+To begin the project, install VirtualBox or another virtualization software to your computer.
 
-### Installing CMake
-The project uses CMake to build the project.  If your machine does not have CMake already installed, download the latest version from the CMake website located [here](https://cmake.org/download/).  Follow the directions on the page to download and install the files.
+###Installing VirtualBox
+To install VirtualBox, download the software [here](https://www.virtualbox.org/wiki/Downloads).  After downloading and installing VirtualBox, download an image of Ubuntu 18.04 and install Ubuntu.  A tutorial on how to do so is located [here](https://www.lifewire.com/install-ubuntu-linux-windows-10-steps-2202108).  
 
 ### Installing ROS2
-The project uses the Eloquent distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/eloquent/Installation.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
+The project uses the Eloquent distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/eloquent/Installation/Linux-Install-Debians.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
 
 ### Installing glib
 Install the glibmm, gtkmm, and gdkmm libraries to build the control panel for the robot.
+sudo apt-get update -y
+sudo apt-get install -y libglibmm-2.4-1c2a
+sudo apt-get install libgtk2.0-dev
+sudo apt-get install libsdl2-dev
+sudo apt-get install libgtkmm-3.0-dev
 
-//TODO: Update information about building control panel via CMake.
-
-//TODO: Add advice and tutorial/links to install via a Virtual Machine
-
-//TODO: Update with instructions for using Docker to install everything once we have a Docker image built for it
+### Building Control Panel
+To build the control panel, many CMake files will need to be changed in the robotcontroller/build folder.  Note that this is not necessary to developing code for the robot and should only be completed if modifying the control panel code.
 
 ## Understanding the Codebase
 First things first: Don't be discouraged by the overall size of this project's package, most of the files/data are auto-generated build/CMake/log files. The code that we're concerned with is under the following directories:
