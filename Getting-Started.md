@@ -1,5 +1,5 @@
 # Welcome to the Razorbotz NASA Robotic Mining Competition Project!
-This page intends to provide a starting point and overview of the project, as well as a roadmap for how to get involved with the project even if you aren't familiar with the code or technology stack. Please note that these links may not be up to date and any links should be followed at your own risk.
+This page intends to provide a starting point and overview of the project, as well as a roadmap for how to get involved with the project even if you aren't familiar with the code or technology stack. Please note that these links may not be up to date and any links should be followed at your own risk.  If you find any links that no longer work or changes that need to be made, please contact me at andrewburroughs17@gmail.com.
 
 ## Overview
 * Prerequisites
@@ -10,16 +10,16 @@ This page intends to provide a starting point and overview of the project, as we
 To begin the project, install VirtualBox or another virtualization software to your computer.  If you are using Linux, disregard the VirtualBox installation.
 
 ### Installing VirtualBox
-To install VirtualBox, download the software [here](https://www.virtualbox.org/wiki/Downloads).  After downloading and installing VirtualBox, download an image of [Ubuntu 18.04](https://releases.ubuntu.com/18.04.6/?_ga=2.242543627.820953038.1632589481-638135785.1631980769) and install Ubuntu.  A tutorial on how to do so is located [here](https://www.lifewire.com/install-ubuntu-linux-windows-10-steps-2202108).  To get the virtual machine to be able to be full screen, enter the following commands in the terminal:
+To install VirtualBox, download the software [here](https://www.virtualbox.org/wiki/Downloads).  After downloading and installing VirtualBox, download an image of [Ubuntu 20.04](http://releases.ubuntu.com/20.04/) and install Ubuntu.  A tutorial on how to do so is located [here](https://linuxhint.com/install_ubuntu_virtualbox_2004/).  To get the virtual machine to be able to be full screen, enter the following commands in the terminal:
 
-sudo apt-get update
+sudo apt update
 
-sudo apt-get install -y gcc make perl
+sudo apt install virtualbox-guest-dkms virtualbox-guest-x11 virtualbox-guest-utils
 
-After executing the commands, click on the Devices drop down menu at the top of the virtual machine.  Click on Insert Guest Additions Image, then click Run and enter the password when prompted.  For any issues, please consult this [installation guide](https://www.toptechskills.com/linux-tutorials-courses/how-to-install-ubuntu-1804-bionic-virtualbox/).
+After executing the commands, click on the Devices drop down menu at the top of the virtual machine.  Click on Insert Guest Additions Image, then click Run and enter the password when prompted.  For any issues, please consult this [installation guide](https://linuxhint.com/install_ubuntu_virtualbox_2004/#:~:text=Installing%20VirtualBox%20Guest%20Additions%20on%20Ubuntu%2020.04%20LTS).
 
 ### Installing ROS2
-The project uses the Eloquent distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/eloquent/Installation/Linux-Install-Debians.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/eloquent/Tutorials.html) to better understand the distribution.
+The project uses the Foxy distribution of ROS2.  The installation guide is located [here](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html).  ROS2 can be built from source or from binary files.  After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
 
 ### Installing glib
 Install the glibmm, gtkmm, and gdkmm libraries to build the control panel for the robot.
